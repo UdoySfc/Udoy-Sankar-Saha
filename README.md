@@ -3,6 +3,9 @@
 **Business Analyst | AI & Data Analytics | | Artificial Intelligence Researcher | | Healthcare Analytics**
 📍 New York, NY
 
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-110%2B%20citations-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=z0P0LaAAAAAJ&hl=en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-saha--udoy-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saha-udoy)
+
 **PROFESSIONAL SUMMARY**
 
 Business analyst with 6+ years across business intelligence, operational reporting, and process improvement. I turn messy data into dashboards and clear requirements that stakeholders can act on.
