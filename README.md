@@ -1,4 +1,4 @@
-# Hi, I'm Udoy Sankar Saha
+# Udoy Sankar Saha
 
 **Business Analyst | AI & Data Analytics | | Artificial Intelligence Researcher | | Healthcare Analytics**
 📍 New York, NY
