@@ -7,9 +7,19 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-saha--udoy-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saha-udoy)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1213--0005-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1213-0005)
 
-**PROFESSIONAL SUMMARY**
+**👤 PROFESSIONAL SUMMARY**
 
-Business analyst with 6+ years across business intelligence, operational reporting, and process improvement. I turn messy data into dashboards and clear requirements that stakeholders can act on.
+- Business Analyst with 6+ years of overall professional experience spanning business intelligence, data analytics, operational
+reporting, and process improvement across digital services, outsourced client operations, and engineering services environments.
+- Experienced in gathering business requirements, performing gap analysis, documenting functional needs, and collaborating with
+cross-functional stakeholders to improve reporting workflows, KPI standardization, and business decision-making processes.
+- Skilled in Power BI, MySQL, Advanced Excel, Power Query, and Google Analytics, with experience developing dashboards,
+validating data, analyzing performance trends, and supporting reporting automation and operational visibility.
+- Improved analytics accuracy from 65% to 85%, maintained 99.7% data validation accuracy, and consistently exceeded 95% KPI
+performance targets through structured quality reviews, reporting improvements, and data-driven operational analysis.
+- Brings experience in customer behavior analysis, business process optimization, KPI reporting, and stakeholder coordination,
+connecting business requirements with analytical findings to support operational improvements and product decisions.
+
 
 ## 🔭 What I'm doing now
 - Marketing Analyst (BI & Business Analysis) at **UpSkill Consultancy Inc**, New York (since Oct 2025)
