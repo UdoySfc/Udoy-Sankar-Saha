@@ -12,6 +12,7 @@ Business analyst and researcher with 6+ years across business intelligence, oper
 - Marketing Analyst (BI & Business Analysis) at **UpSkill Consultancy Inc**, New York (since Oct 2025)
 - Building Power BI dashboards, validating data with MySQL, and analyzing campaign and web performance in Google Analytics 4
 - Researching AI-driven healthcare, federated learning, and predictive analytics
+- Udoy Saha
  
 ## 📈 Impact highlights
 - Cut weekly reporting prep time by **25%** with consolidated Power BI dashboards
