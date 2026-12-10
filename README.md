@@ -4,7 +4,7 @@
 📍 New York, NY
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-110%2B%20citations-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=z0P0LaAAAAAJ&hl=en)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-saha--udoy-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saha-udoy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-saha--udoy-0A66C2)](https://www.linkedin.com/in/saha-udoy)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1213--0005-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1213-0005)
 
 **PROFESSIONAL SUMMARY**
