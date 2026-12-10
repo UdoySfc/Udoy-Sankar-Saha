@@ -1,6 +1,6 @@
 # Hi, I'm Udoy Sankar Saha 👋
  
-**Business Analyst | BI & Marketing Analytics | AI & Healthcare Analytics Researcher**
+Business Analyst | BI & Marketing Analytics | AI & Healthcare Analytics Researcher
 
  
 Business analyst and researcher with 6+ years across business intelligence, operational reporting, and process improvement. I turn messy data into dashboards and clear requirements that stakeholders can act on, and I research how AI and predictive analytics can improve healthcare and business decisions.
