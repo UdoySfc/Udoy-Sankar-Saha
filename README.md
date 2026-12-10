@@ -1,6 +1,6 @@
 # Udoy Sankar Saha
 
-**Business Analyst | AI & Data Analytics | | Artificial Intelligence Researcher | | Healthcare Analytics**
+**Business Analyst | AI & Data Analytics | Artificial Intelligence Researcher | Healthcare Analytics**
 📍 New York, NY
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-110%2B%20citations-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=z0P0LaAAAAAJ&hl=en)
