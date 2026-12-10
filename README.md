@@ -1,6 +1,6 @@
-# Hi, I'm Udoy Sankar Saha 👋
+# Hi, I'm Udoy Sankar Saha
 
-**Business Analyst | BI & Marketing Analytics**
+**Business Analyst | AI & Data Analytics | | Artificial Intelligence Researcher | | Healthcare Analytics**
 📍 New York, NY
 
 Business analyst with 6+ years across business intelligence, operational reporting, and process improvement. I turn messy data into dashboards and clear requirements that stakeholders can act on.
