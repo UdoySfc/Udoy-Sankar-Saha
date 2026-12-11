@@ -75,10 +75,3 @@ connecting business requirements with analytical findings to support operational
 - Transform Your Business Through Business, Management, Marketing, and Related Support Services - **A. Stotz Academy**
 
 
-
-## 📫 Let's connect
-- LinkedIn: [add your LinkedIn URL]
-- Email: udoy.saha.sfc2026@gmail.com
-
----
-*Open to business analyst, BI analyst, and marketing analytics roles.*
