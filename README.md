@@ -32,10 +32,11 @@ connecting business requirements with analytical findings to support operational
 | **Business Analysis** | BRD/FRD, gap analysis, process mapping, user stories, acceptance criteria, UAT |
 | **Delivery** |  Asana, Cross-Functional Coordination, Change Management, Microsoft Teams |
 
+## 💼 Experience
+- **UpSkill Consultancy Inc**, Marketing Analyst , New York | Oct 2025 – Present
+- **Quantanite**, Business Analyst, Bangladesh | Sep 2020 – Jul 2023
+- **Steel Touch Engineering**, Business Analyst, Bangladesh | Feb 2018 – Aug 2020
 
-## 🔭 What I'm doing now
-- Marketing Analyst (BI & Business Analysis) at **UpSkill Consultancy Inc**, New York (since Oct 2025)
-- Building Power BI dashboards, validating data with MySQL, and analyzing campaign and web performance in Google Analytics 4
 
 ## 📈 Impact highlights
 - Cut weekly reporting prep time by **25%** with consolidated Power BI dashboards
