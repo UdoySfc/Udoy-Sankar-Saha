@@ -37,43 +37,44 @@ connecting business requirements with analytical findings to support operational
 - **Quantanite**, Business Analyst, Bangladesh | Sep 2020 – Jul 2023
 - **Steel Touch Engineering**, Business Analyst, Bangladesh | Feb 2018 – Aug 2020
 
-
 ## 📈 Impact highlights
-- Cut weekly reporting prep time by **25%** with consolidated Power BI dashboards
-- Improved lead attribution accuracy by **18%** by reconciling GA conversion data with campaign reports in MySQL
-- Raised analytics accuracy from **65% to 85%** and held **99.7%** data validation accuracy
-- Automated recurring KPI reports in Excel, reducing manual effort by **30%**
-
-
+- **Data Analytics & Accuracy:** Improved analytics accuracy from **65% to 85%** through structured data validation, analytical reviews, and reporting improvements.
+- **Data Quality & Reliability:** Maintained **99.7%** data validation accuracy through systematic quality checks, data reconciliation, and exception analysis.
+- **Business Intelligence & Automation:** Developed Power BI dashboards and automated reporting workflows, reducing reporting preparation time by **25%** and improving operational visibility.
+- **Customer & Predictive Analytics:** Analyzed **15,000+** website sessions using Google Analytics 4, behavioral segmentation, and customer journey analysis to identify optimization opportunities.
+- **Research & Applied Analytics:** Contributed to peer-reviewed research in AI, business analytics, and healthcare-related applications, connecting analytical methods with practical business and societal challenges.
 
 ## 📊 Featured Projects
 
 **UpCare MediConnect: Healthcare Business Process & Requirements Analysis**
-Documented 18 functional requirements, mapped current-state and future-state workflows, and defined use cases and acceptance criteria for a healthcare service request process.
-*Skills: requirements elicitation, process mapping, traceability, use cases*
+- Documented healthcare service requirements through stakeholder discussions and workflow assessments, defining 18 functional requirements to clarify patient inquiry handling, service coordination, and system expectations.
+- Redesigned service request workflows using current-state and future-state process mapping, targeting a 22% reduction in unnecessary handoffs and improving the proposed request routing process.
+- Specified functional use cases and acceptance criteria through requirements traceability and scenario reviews, projecting a 17% reduction in clarification effort during healthcare service workflow validation.
 
-**Consumer Behavior & Digital Journey Analysis (Google Analytics 4)**
-Analyzed 15,000+ website sessions, compared new and returning visitor cohorts, and proposed navigation and content changes based on behavioral segmentation.
-*Skills: GA4, event analysis, cohort analysis, customer journey mapping*
+**Consumer Behavior & Digital Journey Analysis Using Google Analytics**
+- Examined 15,000+ website sessions using Google Analytics 4 and event-level behavioral analysis, identifying navigation barriers that affected visitor progression through key digital interactions.
+- Compared new and returning visitor cohorts through engagement analysis and customer journey mapping, identifying a 19% behavioral difference to explain variations in content discovery patterns.
+- Proposed navigation and content structure improvements using behavioral segmentation findings, outlining user experience changes projected to increase visitor engagement by 13%.
 
 **Digital Marketing Strategy & Business Growth Analysis**
-Benchmarked 10 brands with SWOT and market intelligence, then modeled investment scenarios in Excel to prioritize market expansion recommendations.
-*Skills: competitive analysis, cost-benefit analysis, financial modeling*
-
-## 💼 Experience
-- **UpSkill Consultancy Inc**, Marketing Analyst (BI & Business Analysis), New York | Oct 2025 – Present
-- **Quantanite**, Business Analyst, Bangladesh | Sep 2020 – Jul 2023
-- **Steel Touch Engineering**, Business Analyst, Bangladesh | Feb 2018 – Aug 2020
+- Researched competitive positioning through SWOT analysis and market intelligence assessments, evaluating 10 brands to identify underserved segments and potential business expansion opportunities.
+- Modeled alternative investment scenarios using Excel-based financial calculations and cost-benefit analysis, identifying resource allocation options with a projected 16% reduction in customer acquisition expenses.
+- Prioritized market expansion recommendations through financial feasibility analysis and competitive benchmarking, outlining investment decisions targeting a 21% improvement in projected investment efficiency.
 
 ## 🎓 Education & Certifications
-- **MS in Management**, St. Francis College (2025)
-- **BBA in Finance and Marketing**, East West University (2018)
-- Microsoft Power BI Data Analyst Professional Certificate
-- Google Data Analytics Professional Certificate
-- Business Analytics Specialization
-- Data Visualization with Tableau Specialization
-- Business Analysis & Process Management
-- Agile with Atlassian Jira
+- **Master of Science in Management**, St. Francis College - **2025**
+- **BBA in Finance and Marketing**, East West University - **2018**
+- Business Analysis & Process Management - **Coursera**
+- Business Analytics Specialization - **Coursera**
+- Microsoft Power BI Data Analyst Professional Certificate - **Coursera**
+- Google Data Analytics Professional Certificate - **Coursera**
+- Agile with Atlassian Jira - **Coursera**
+- Data Visualization with Tableau Specialization - **Coursera**
+- Digital Marketing - **JanBask Training**
+- Supply Chain Management Specialization - **Rutgers Business School**
+- Transform Your Business Through Business, Management, Marketing, and Related Support Services - **A. Stotz Academy**
+
+
 
 ## 📫 Let's connect
 - LinkedIn: [add your LinkedIn URL]
