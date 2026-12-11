@@ -3,10 +3,10 @@
 **Business Analyst | AI & Data Analyst | Artificial Intelligence Researcher | Healthcare Analyst**
 📍 New York, NY
 
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-110%2B%20citations-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=z0P0LaAAAAAJ&hl=en)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-saha--udoy-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saha-udoy)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:udoy.saha.sfc2026@gmail.com)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1213-0005)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-110%2B%20citations-F3F4F6?logo=googlescholar&logoColor=4285F4)](https://scholar.google.com/citations?user=z0P0LaAAAAAJ&hl=en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F3F4F6?logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2BCg==)](https://www.linkedin.com/in/saha-udoy)
+[![Email](https://img.shields.io/badge/Email-F3F4F6?logo=gmail&logoColor=EA4335)](mailto:udoy.saha.sfc2026@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-F3F4F6?logo=orcid&logoColor=A6CE39)](https://orcid.org/0009-0003-1213-0005)
 
 ## 📝 Professional Summary
 
@@ -21,6 +21,17 @@ performance targets through structured quality reviews, reporting improvements, 
 - Brings experience in customer behavior analysis, business process optimization, KPI reporting, and stakeholder coordination,
 connecting business requirements with analytical findings to support operational improvements and product decisions.
 
+## 🛠️ Technical Skills & Tools
+
+| Area | Tools & Methods |
+|---|---|
+| **BI & Visualization** | Power BI, DAX, Power Query, Tableau, KPI scorecards, executive dashboards |
+| **SQL & Data Analysis** | MySQL, joins, CTEs, subqueries, data validation, reconciliation, EDA, root cause analysis |
+| **Reporting** | Advanced Excel, Pivot Tables, XLOOKUP, VLOOKUP, Power Pivot , variance and trend analysis |
+| **Web & Customer Analytics** | Google Analytics 4, Google Tag Manager, and segmentation analysis |
+| **Business Analysis** | BRD/FRD, gap analysis, process mapping, user stories, acceptance criteria, UAT |
+| **Delivery** |  Asana, Cross-Functional Coordination, Change Management, Microsoft Teams |
+
 
 ## 🔭 What I'm doing now
 - Marketing Analyst (BI & Business Analysis) at **UpSkill Consultancy Inc**, New York (since Oct 2025)
@@ -32,16 +43,7 @@ connecting business requirements with analytical findings to support operational
 - Raised analytics accuracy from **65% to 85%** and held **99.7%** data validation accuracy
 - Automated recurring KPI reports in Excel, reducing manual effort by **30%**
 
-## 🛠️ Skills & Tools
 
-| Area | Tools & Methods |
-|---|---|
-| **BI & Visualization** | Power BI, DAX, Power Query, Tableau, KPI scorecards, executive dashboards |
-| **SQL & Data Analysis** | MySQL, joins, CTEs, subqueries, data validation, reconciliation, EDA, root cause analysis |
-| **Reporting** | Advanced Excel, Pivot Tables, XLOOKUP, Power Pivot, variance and trend analysis |
-| **Web & Customer Analytics** | Google Analytics 4, Google Tag Manager, funnel, cohort, and segmentation analysis |
-| **Business Analysis** | BRD/FRD, gap analysis, process mapping, user stories, acceptance criteria, UAT |
-| **Delivery** | Agile/Scrum, Jira, Confluence, Asana |
 
 ## 📊 Featured Projects
 
