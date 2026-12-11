@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-saha--udoy-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saha-udoy)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--1213--0005-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1213-0005)
 
-**👤 PROFESSIONAL SUMMARY**
+## 🧑‍💼 Professional Summary
 
 - Business Analyst with 6+ years of overall professional experience spanning business intelligence, data analytics, operational
 reporting, and process improvement across digital services, outsourced client operations, and engineering services environments.
