@@ -25,11 +25,11 @@ connecting business requirements with analytical findings to support operational
 
 | Area | Tools & Methods |
 |---|---|
-| **BI & Visualization** | Power BI, DAX, Power Query, Tableau, KPI scorecards, executive dashboards |
-| **SQL & Data Analysis** | MySQL, joins, CTEs, subqueries, data validation, reconciliation, EDA, root cause analysis |
-| **Reporting** | Advanced Excel, Pivot Tables, XLOOKUP, VLOOKUP, Power Pivot , variance and trend analysis |
-| **Web & Customer Analytics** | Google Analytics 4, Google Tag Manager, and segmentation analysis |
-| **Business Analysis** | BRD/FRD, gap analysis, process mapping, user stories, acceptance criteria, UAT |
+| **BI & Visualization** | Power BI, DAX, Power Query, Tableau, KPI Scorecards, Executive Dashboards |
+| **SQL & Data Analysis** | MySQL, Joins, CTEs, Subqueries, Data Validation, Reconciliation, EDA, Root Cause Analysis |
+| **Reporting** | Advanced Excel, Pivot Tables, XLOOKUP, VLOOKUP, Power Pivot , Variance and Trend Analysis |
+| **Web & Customer Analytics** | Google Analytics 4, Google Tag Manager, and Segmentation Analysis |
+| **Business Analysis** | BRD/FRD, Gap Analysis, Process Mapping, User Stories, Acceptance Criteria, UAT |
 | **Delivery** |  Asana, Cross-Functional Coordination, Change Management, Microsoft Teams |
 
 ## 💼 Experience
